@@ -11,6 +11,10 @@ Fornecer uma maneira de acessar os elementos de um objeto agregado sequencialmen
 sem expor sua representação a sua estrutura interna.
 Ex.: Listas, array ...
 
+Obs.: Iterator também é encontrado na própria API do java Collections. 
+java.util.iterator - javax.swing.text.ElementIterator - java.text.StringCharacterIterator
+
+
 ## Motivação
 Um objeto agregado, como uma lista, deve fornecer uma maneira de acessar os elementos sem expor sua estrutura interna.
 
