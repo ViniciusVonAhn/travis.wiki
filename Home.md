@@ -60,6 +60,16 @@ Quando definido por um algoritmo separado do agregador, ele permite buscas mais 
 ## Funções Adicionais
 todo iterador possui um método que inicia o iterador (first), avança o iterator (next), verifica se já encerrou o percurso (isDone) e o que retorna o objeto atual (currentItem).
 
+## Vantagens
+
+* Interface simplificada: Acesso é simples e uniforme para todos os tipos de coleção.
+* Mais de um iterador: É possível ter mais de um acesso a coleção em pontos diferentes.
+* Múltiplas formas de acesso: Basta implementar um novo iterador com uma nova lógica de acesso.
+
+## Desvantagens
+* A interface pode não fornecer todas as operações desejadas.
+* O acesso indireto pode reduzir a performance.
+
 
 
 
